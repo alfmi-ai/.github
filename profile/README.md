@@ -54,7 +54,7 @@ Paid plans will also be available. Alfmi.ai can be self-hosted end-to-end for fu
 
 ## Screenshots
 
-<img width="1656" height="1509" alt="image" src="https://github.com/user-attachments/assets/c27ba5c4-bba4-4910-82d8-21b61cfd41d3" />
+<img width="1313" height="1198" alt="image" src="https://github.com/user-attachments/assets/6e2a51b2-cb96-48fd-a0cc-42cdc26718ff" />
 
 <img width="1772" height="1504" alt="image" src="https://github.com/user-attachments/assets/8430bc3b-5985-4641-8764-72ecb060b5d4" />  
 
