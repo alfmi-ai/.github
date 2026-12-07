@@ -9,6 +9,8 @@ Alfmi.ai runs real end-to-end coding jobs against full repositories: it checks o
 
 https://github.com/alfmi-ai/alfmi.ai
 
+https://github.com/alfmi-ai/ProjectView
+
 https://github.com/alfmi-ai/IPFSVerifier
 
 ### [Try the App](https://alfmi.ai) (Available January 2027 or later)
