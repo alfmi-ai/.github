@@ -98,7 +98,6 @@ Alfmi.ai is built with a focus on privacy and security. User data sent in chats/
 ## License
 
 MIT License See [`LICENSE`](https://github.com/alfmi-ai/alfmi.ai/blob/main/LICENSE).  
-[`Uptime Webapp`](https://github.com/alfmi-ai/uptime)
 
 ## Company
 
