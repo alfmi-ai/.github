@@ -5,11 +5,11 @@ Alfmi.ai runs real end-to-end coding jobs against full repositories: it checks o
 
 **An entire AI workspace for building. Code, Chat, Image Design.**
 
-### [View the Code](https://github.com/alfmi-ai/alfmi.ai) (Available January 2027 or later)
+### [View the Code](https://github.com/alfmi-ai/alfmi.ai)
 
-https://github.com/alfmi-ai/alfmi.ai (Available January 2027 or later)
+https://github.com/alfmi-ai/alfmi.ai
 
-https://github.com/alfmi-ai/IPFSVerifier (Available now)
+https://github.com/alfmi-ai/IPFSVerifier
 
 ### [Try the App](https://alfmi.ai) (Available January 2027 or later)
 
